@@ -1,25 +1,33 @@
-# ESTADO · mac-miller-artist-showcase
+# ESTADO — mac-miller-artist-showcase
 
-Actualizado: 23 nov 2026, hora de CDMX (curaduría de ramas). Archivo corto de portabilidad: con esto se retoma el repo en cualquier herramienta.
+_Actualizado: 30 nov 2026, 19:00 CDMX (UTC-6), por el Curador de Ramas (Ignacio Fuentes). Rama integradora `curaduria/integracion-30nov`._
 
 ## Qué es
 4Geeks HTML CSS Mac Miller artist showcase
 
-## Cómo arrancar
-Ver `README.md`. Más contexto: `README.md`.
+## Cómo arrancarlo
+abrir `index.html` en el navegador (sitio estático)
 
-## Rama principal
-`main` en `da6ae0b4bb2676aaba62f7c3c8a3b0a9123a25d7` antes de este PR.
+## SHA de main previsto
+- main antes del integrador: `f52262f2b6c8e29ee70653f6b38335bfe56e4b5d`
+- punta del integrador sin este archivo: `f52262f2b6c8e29ee70653f6b38335bfe56e4b5d`
+- Al fusionar el PR integrador, main queda con el contenido de esta rama (el SHA final lo da el merge de Dominick).
 
-## PRs vivos
-- Ninguno además de este.
+## Qué entra a main con este integrador
+- Solo este ESTADO.md.
 
-## Ramas vivas o protegidas
-- `v4-authored-visual-rebuild`
-- Ramas archivadas: tags `archivo/<rama>-23nov` (ver `git tag -l "archivo/*"`).
+## PRs y ramas que siguen vivos y por qué
+- Ningún PR abierto se conserva.
+- rama `v4-authored-visual-rebuild`: 4Geeks: no es entrega aprobada (grupo 2); no se integra
 
-## Secretos que no van en el repo
-Llaves de API, tokens, `.env`, credenciales de nube y datos personales: nunca en Git. Se guardan fuera (gestor de secretos o variables de entorno); en el repo solo pueden ir nombres de variables o un `.env.example` sin valores.
+## Pendiente de la decisión de Miguel (después de fusionar)
+- borrar 1 ramas ya contenidas (cada una con tag `archivo/…-30nov`); lista en prs_30nov.csv / ramas_30nov.csv de la curaduría
+
+## Qué secretos no van en el repo
+- Claves de API (OpenAI, Anthropic, ElevenLabs, Google, etc.), tokens de GitHub y contraseñas: solo en variables de entorno o en el gestor de secretos.
+- Archivos `.env` reales, correos personales, IDs de voz y audios de voces: fuera del repo.
+- Si hace falta un ejemplo, `.env.example` con nombres de variables y sin valores.
 
 ## Dónde se retoma
-Este PR (`curaduria/estado-vigente-23nov`). Integra: solo este archivo. Índice general: `/workspace/INDICE_ESTADO.md` (caja de Grok Bot).
+- Dominick revisa y fusiona el PR integrador (sin force push).
+- Después, con el sí de Miguel, se cierran/borran los elementos marcados; los que siguen vivos esperan lo indicado arriba.
